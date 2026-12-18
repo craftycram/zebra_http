@@ -1,0 +1,19 @@
+services:
+  zebra:
+    image: ghcr.io/craftycram/barcodescanner_http:latest
+    build: .
+    restart: unless-stopped
+    ports:
+      - '3001:3001'
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      SCANNER_PORT: /dev/ttyACM0
+    # Pass the scanner through. Docker only maps devices present at start: if you replug the
+    # scanner, restart the container (or use a udev symlink + device_cgroup_rules).
+    devices:
+      - /dev/ttyACM0:/dev/ttyACM0
+    # If the device isn't group `dialout` (gid 20) on your host, add its gid:
+    # group_add:
+    #   - '20'
