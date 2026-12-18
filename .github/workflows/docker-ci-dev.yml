@@ -21,7 +21,7 @@ jobs:
         with:
           push: ${{ github.ref == 'refs/heads/dev' }}
           tags: |
-            ghcr.io/${{ github.repository }}:dev
-            ghcr.io/${{ github.repository }}:run-${{ github.run_id }}-${{ github.run_attempt }}
-            ghcr.io/${{ github.repository }}:dev-${{ github.run_id }}-${{ github.run_attempt }}
-            ghcr.io/${{ github.repository }}:sha-${{ github.sha }}
+            ghcr.io/${{ github.repository_owner }}/zebra_http:dev
+            ghcr.io/${{ github.repository_owner }}/zebra_http:run-${{ github.run_id }}-${{ github.run_attempt }}
+            ghcr.io/${{ github.repository_owner }}/zebra_http:dev-${{ github.run_id }}-${{ github.run_attempt }}
+            ghcr.io/${{ github.repository_owner }}/zebra_http:sha-${{ github.sha }}

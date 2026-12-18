@@ -31,7 +31,7 @@ events. These are temporary changes, applied again after every reconnect or scan
 ```yaml
 services:
   zebra:
-    image: ghcr.io/craftycram/barcodescanner_http:latest
+    image: ghcr.io/craftycram/zebra_http:latest
     restart: unless-stopped
     ports:
       - '3001:3001'

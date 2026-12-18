@@ -1,6 +1,6 @@
 services:
   zebra:
-    image: ghcr.io/craftycram/barcodescanner_http:latest
+    image: ghcr.io/craftycram/zebra_http:latest
     build: .
     restart: unless-stopped
     ports:
